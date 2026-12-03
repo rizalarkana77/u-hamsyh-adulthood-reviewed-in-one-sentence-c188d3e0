@@ -1,8 +1,8 @@
 # Adulthood, Reviewed in One Sentence
 
-![make.fun entry](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0.svg)
-![rank](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/rizalarkana77/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/rank.svg)
-![reward](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/rizalarkana77/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/reward.svg)
+[![make.fun entry](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0.svg)](https://make.fun/bounty/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
+[![rank](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/rizalarkana77/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/rank.svg)](https://make.fun/bounty/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
+[![reward](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/rizalarkana77/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/reward.svg)](https://make.fun/bounty/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
 
 Entry for the make.fun competition **"Adulthood, Reviewed in One Sentence"**:
 one sentence, at most 25 words, written like a product review of being an
